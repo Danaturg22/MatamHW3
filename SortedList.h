@@ -8,23 +8,25 @@ namespace mtm {
     template <typename T>
     class SortedList {
     public:
-        /**
-         *
-         * the class should support the following public interface:
-         * if needed, use =defualt / =delete
-         *
-         * constructors and destructor:
-         * 1. SortedList() - creates an empty list.
-         * 2. copy constructor
-         * 3. operator= - assignment operator
-         * 4. ~SortedList() - destructor
-         *
-         * iterator:
-         * 5. class ConstIterator;
-         * 6. begin method
-         * 7. end method
-         *
-         * functions:
+         //constructors and destructor:
+         SortedList() : head(nullptr),size(0){} // - creates an empty list.
+         SortedList(const SortedList& original): head(nullptr), size(0){
+            Node* current = original.head;
+            while(current != nullptr){
+               insert(current->value);
+                current = current->next;
+            }
+         }
+
+         operator= - assignment operator
+         ~SortedList() - destructor
+
+         //* iterator:
+         class ConstIterator;
+         begin method
+         end method
+
+         /* functions:
          * 8. insert - inserts a new element to the list
          * 9. remove - removes an element from the list
          * 10. length - returns the number of elements in the list
