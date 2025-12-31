@@ -7,6 +7,16 @@ namespace mtm {
 
     template <typename T>
     class SortedList {
+    private:
+        struct Node{
+            T value; // value in a generic type
+            Node* next; //pointer to the next node in the list
+            //Node constractor:
+            Node(const T& value) : value(value),next(nullptr){}
+        };
+        Node* head; //pointer to the head node of the list
+        int size; //saves how many nodes in the list
+
     public:
          //constructors and destructor:
          SortedList() : head(nullptr),size(0){} // - creates an empty list.
