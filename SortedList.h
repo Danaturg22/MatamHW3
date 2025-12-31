@@ -67,3 +67,12 @@ namespace mtm {
     };
 }
 
+
+
+
+/**
+         *
+         * the class should support the following public interface:
+         * if needed, use =defualt / =delete
+         */
+
