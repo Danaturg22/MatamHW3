@@ -20,7 +20,7 @@ namespace mtm {
     public:
          //constructors and destructor:
          SortedList() : head(nullptr),size(0){} // - creates an empty list.
-         SortedList(const SortedList& original): head(nullptr), size(0){
+         SortedList(const SortedList& original): head(nullptr), size(0){ //copy constractor
             Node* current = original.head;
             while(current != nullptr){
                insert(current->value);
