@@ -27,9 +27,32 @@ namespace mtm {
                 current = current->next;
             }
          }
-
-         operator= - assignment operator
-         ~SortedList() - destructor
+         SortedList& operator=(const SortedList& original){ //- assignment operator
+            if(this !=& original){
+                Node* current = head;
+                while(current!= nullptr){
+                    Node* temporary = current;
+                    current = current->next;
+                    delete temporary;
+                }
+                head = nullptr;
+                size = 0;
+                current = original.head;
+                while(current != nullptr) {
+                    insert(current->value);
+                    current = current->next;
+                }
+            }
+             return *this;
+         }
+         ~SortedList(){// - destructor
+             Node* current = head;
+             while(current != nullptr) {
+                 Node* temp = current;
+                 current = current->next;
+                 delete temp;
+             }
+         }
 
          //* iterator:
          class ConstIterator;
