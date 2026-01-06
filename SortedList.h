@@ -15,6 +15,7 @@ namespace mtm {
             }
         };
 
+
         Node* head; //pointer to the head node of the list
         int size; //saves how many nodes in the list
 
@@ -48,6 +49,7 @@ namespace mtm {
                     current = current->next;
                 }
             }
+
             return *this;
         }
 
@@ -70,6 +72,8 @@ namespace mtm {
             size++;
             return *this;
         }
+
+
 
         int length() const {
             return size;
@@ -138,6 +142,7 @@ namespace mtm {
 
     template <class T>
     class SortedList<T>::ConstIterator {
+
         /**
          * the class should support the following public interface:
          * if needed, use =defualt / =delete
@@ -152,10 +157,23 @@ namespace mtm {
          * 5. operator* - returns the element the iterator points to
          * 6. operator++ - advances the iterator to the next element
          * 7. operator!= - returns true if the iterator points to a different element
-         *
+         
          */
-    };
-}
+
+
+        const Node* current; //iterator points to the current node
+        explicit ConstIterator(const Node* node) : current(node){}
+    public:
+
+        ConstIterator& operator++() {
+           if(current == nullptr) {//if the iterator is at the end of the list
+               throw std::out_of_range("Iterator out of range");
+           }
+            current = current ->next;
+            return +this; 
+        }
+
+
 
 
 /**
