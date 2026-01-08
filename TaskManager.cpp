@@ -107,7 +107,6 @@ void TaskManager::printAllTasks() const {
     }
 }
 
-//note to Dana: check insertions order!!!!!!!!!!!!!!!!!!!!
 
 // printTasksByType gets a task type and prints all tasks of this type by priority order
 void TaskManager::printTasksByType(TaskType type) const {
