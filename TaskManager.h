@@ -15,7 +15,7 @@ private:
     static const int MAX_PERSONS = 10;
     Person employees[MAX_PERSONS]; //array of all employees
     int numberOfEmployees; //counts how many employees
-
+    int taskIdCounter;
     // Note - Additional private fields and methods can be added if needed.
 
 public:
@@ -24,13 +24,15 @@ public:
      *
      * Note - you may add =default if needed.
      */
-~TaskManager();
- TaskManager(): numberOfEmployees(0) {
- }
+    ~TaskManager();
+
+    TaskManager() : numberOfEmployees(0), taskIdCounter(0) {
+    }
+
     /**
      * @brief Deleted copy constructor to prevent copying of TaskManager objects.
      */
- //ask Dana is she did this
+    //ask Dana is she did this
     TaskManager(const TaskManager& other) = delete;
 
     /**

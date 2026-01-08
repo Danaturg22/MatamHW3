@@ -14,10 +14,13 @@ TaskManager::~TaskManager() {
 
 
 void TaskManager::assignTask(const string& personName, const Task& task) {
+    Task taskWithId = task; //copy task to a new Task element with id
+    taskWithId.setId(taskIdCounter); //sets id
+    taskIdCounter++; //update counter
     for (int i = 0; i < numberOfEmployees; ++i) {
         //check if the person is inside the TaskManger's list of employees
         if (employees[i].getName() == personName) {
-            employees[i].assignTask(task);
+            employees[i].assignTask(taskWithId);
             return;
         }
     }
@@ -29,7 +32,7 @@ void TaskManager::assignTask(const string& personName, const Task& task) {
 
         employees[numberOfEmployees] = Person(personName);
         employees[numberOfEmployees].setTasks(tasks);
-        employees[numberOfEmployees].assignTask(task);
+        employees[numberOfEmployees].assignTask(taskWithId);
         numberOfEmployees++;
         // number of employees is at full
     }
