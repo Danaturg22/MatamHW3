@@ -3,6 +3,8 @@
 #include <iostream>
 #include <stdexcept>
 
+#include "SortedList.h"
+
 namespace mtm {
     template <typename T>
     class SortedList {
@@ -73,7 +75,7 @@ namespace mtm {
                 return *this;
             }
             Node* pointer = head; //need to insert node in the middle or the end of the list
-            while (pointer->next != nullptr && (pointer->next->value) >= element) {
+            while (pointer->next != nullptr && !(element > pointer->next->value)) {
                 pointer = pointer->next; //move pointer
             }
             //when loop done, current value of the list isn't bigger or equal to element anymore
@@ -125,6 +127,13 @@ namespace mtm {
                 size--;
             }
             return *this;
+        }
+
+        SortedList& remove(const ConstIterator& iterator) {
+            if (iterator == end()) {
+                return *this; //nothing to remove
+            }
+            return remove(*iterator);
         }
 
         template <typename Predicate>
