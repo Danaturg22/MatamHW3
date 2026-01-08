@@ -107,7 +107,7 @@ namespace mtm {
                 //if list is empty, nothing to remove
                 return *this;
             }
-            if (head->value == element) {
+            if (!(head->value > element) && !(element > head->value)) {
                 //if element is the first
                 const Node* toDelete = head;
                 head = head->next;
@@ -116,7 +116,8 @@ namespace mtm {
                 return *this;
             }
             Node* pointer = head; //pointer to run the list
-            while (pointer->next != nullptr && pointer->next->value != element) {
+            while (pointer->next != nullptr && (pointer->next->value > element
+                        || element > pointer->next->value)) {
                 pointer = pointer->next;
             }
             if (pointer->next != nullptr) {
