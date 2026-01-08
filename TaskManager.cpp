@@ -102,5 +102,21 @@ void TaskManager::printAllTasks() const {
 
 //note to Dana: check insertions order!!!!!!!!!!!!!!!!!!!!
 
-
-
+// printTasksByType gets a task type and prints all tasks of this type by priority order
+void TaskManager::printTasksByType(TaskType type) const {
+    SortedList<Task> tasksOfType; //temporary Sortedlist to save the tasks of the received type
+    for (int i = 0; i < numberOfEmployees; i++) {
+        //list of all the tasks of an employee
+        const SortedList<Task>& employeeTasks = employees[i].getTasks();
+        //checks every task
+        for (auto iterator = employeeTasks.begin(); iterator != employeeTasks.end(); ++iterator) {
+            if ((*iterator).getType() == type) {
+                tasksOfType.insert(*iterator); //insert every task of the received type to
+            } //the tasksOfType list
+        }
+    }
+    for (auto iterator = tasksOfType.begin(); iterator != tasksOfType.end(); ++iterator) {
+        //prints tasks
+        std::cout << (*iterator) << std::endl;
+    }
+}
