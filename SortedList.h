@@ -33,8 +33,8 @@ namespace mtm {
             for (SortedList<T>::ConstIterator iterator = original.begin();
                  iterator != original.end(); ++iterator) {
                 this->insert(*iterator);
-                 }
             }
+        }
 
         SortedList& operator=(const SortedList& original) {
             //- assignment operator
@@ -51,7 +51,7 @@ namespace mtm {
             for (SortedList<T>::ConstIterator iterator = original.begin();
                  iterator != original.end(); ++iterator) {
                 this->insert(*iterator);
-                 }
+            }
             return *this;
         }
 

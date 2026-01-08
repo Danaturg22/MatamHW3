@@ -25,7 +25,7 @@ void TaskManager::assignTask(const string& personName, const Task& task) {
     //if not then add the personName to the array
     if (numberOfEmployees < MAX_PERSONS) {
         //create a tasks sortedlist for the new employee who was just added to the TaskManger
-        SortedList<Task>* tasks = new SortedList<Task>;
+        SortedList<Task> tasks;
 
         employees[numberOfEmployees] = Person(personName);
         employees[numberOfEmployees].setTasks(*tasks);
@@ -55,7 +55,7 @@ void TaskManager::bumpPriorityByType(TaskType type, int priority) {
     for (int i = 0; i < numberOfEmployees; ++i) {
         const SortedList<Task>& oldTasks = employees[i].getTasks();
 
-        SortedList<Task>* newTasks = new SortedList<Task>;
+        SortedList<Task> newTasks;
 
         for (auto it = oldTasks.begin(); it != oldTasks.end(); ++it) {
             Task t = *it;
@@ -66,7 +66,7 @@ void TaskManager::bumpPriorityByType(TaskType type, int priority) {
 
             newTasks->insert(t);
         }
-        //delete &oldTasks;
+        delete &oldTasks;
         employees[i].setTasks(*newTasks);
     }
 }
