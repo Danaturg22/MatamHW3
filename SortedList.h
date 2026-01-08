@@ -139,7 +139,7 @@ namespace mtm {
             return filteredList;
         }
 
-        template<typename Operation>
+        template <typename Operation>
         SortedList apply(Operation operation) const {
             SortedList appliedList;
             for (auto iterator = begin(); iterator != end(); ++iterator) {
