@@ -130,10 +130,10 @@ namespace mtm {
         }
 
         SortedList& remove(const ConstIterator& iterator) {
-            if (iterator == end()) {
+            if (!(iterator != end())) {
                 return *this; //nothing to remove
             }
-            return remove(*iterator);
+            return remove(*iterator); //return the remove function with the element of the iterator
         }
 
         template <typename Predicate>
