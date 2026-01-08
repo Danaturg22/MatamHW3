@@ -107,7 +107,7 @@ namespace mtm {
             }
             if (!(head->value > element) && !(element > head->value)) {
                 //if element is the first
-                const Node* toDelete = head;
+                Node* toDelete = head;
                 head = head->next;
                 delete toDelete;
                 size--;
@@ -120,7 +120,7 @@ namespace mtm {
             }
             if (pointer->next != nullptr) {
                 //otherwise we didn't find element in the list
-                const Node* toDelete = pointer->next;
+                Node* toDelete = pointer->next;
                 pointer->next = pointer->next->next;
                 delete toDelete;
                 size--;

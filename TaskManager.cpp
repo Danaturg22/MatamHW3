@@ -28,7 +28,7 @@ void TaskManager::assignTask(const string& personName, const Task& task) {
         SortedList<Task> tasks;
 
         employees[numberOfEmployees] = Person(personName);
-        employees[numberOfEmployees].setTasks(*tasks);
+        employees[numberOfEmployees].setTasks(tasks);
         employees[numberOfEmployees].assignTask(task);
         numberOfEmployees++;
         // number of employees is at full
@@ -64,10 +64,10 @@ void TaskManager::bumpPriorityByType(TaskType type, int priority) {
                 t.setPriority(t.getPriority() + priority);
             }
 
-            newTasks->insert(t);
+            newTasks.insert(t);
         }
-        delete &oldTasks;
-        employees[i].setTasks(*newTasks);
+        //delete &oldTasks;
+        employees[i].setTasks(newTasks);
     }
 }
 
