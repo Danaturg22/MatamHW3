@@ -1,3 +1,127 @@
+* commit 1ec4906fe51608e7fddd10034deffda82902c3ae
+| Author: Danaturg22 <danat@danastab.localdomain>
+| Date:   Thu Jan 8 22:44:03 2026 +0200
+| 
+|     add dry
+| 
+|  dry.pdf | Bin 0 -> 260202 bytes
+|  1 file changed, 0 insertions(+), 0 deletions(-)
+| 
+* commit d4f14d09ac43852333448faacc8a91ac2d052847
+| Author: Danaturg22 <danat@danastab.localdomain>
+| Date:   Thu Jan 8 22:35:16 2026 +0200
+| 
+|     add log
+| 
+|  log.txt | 370 ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+|  1 file changed, 370 insertions(+)
+| 
+* commit 3e1bc62a0208a3fff70bd847fd56ce50b6de0151
+| Author: Danaturg22 <danat@danastab.localdomain>
+| Date:   Thu Jan 8 22:22:39 2026 +0200
+| 
+|     remove files
+| 
+|  Task.cpp |  93 -----------
+|  Task.h   | 126 ---------------
+|  main.cpp | 532 -------------------------------------------------------------
+|  3 files changed, 751 deletions(-)
+| 
+* commit 16934c9afa68ab4bd828a8b882b6d93db2a7485a
+| Author: Danaturg22 <danat@danastab.localdomain>
+| Date:   Thu Jan 8 22:21:36 2026 +0200
+| 
+|     remove files
+| 
+|  .gitignore           |  6 ----
+|  CMakeLists.txt       | 19 ------------
+|  Person.cpp           | 51 --------------------------------
+|  Person.h             | 79 --------------------------------------------------
+|  README.md            |  6 ----
+|  tests/test1.expected |  3 --
+|  tests/test2.expected |  3 --
+|  tests/test3.expected | 30 -------------------
+|  tests/test4.expected |  3 --
+|  tests/test5.expected |  3 --
+|  tests/test6.expected | 15 ----------
+|  11 files changed, 218 deletions(-)
+| 
+* commit 5de5d9e0cfe67e4dfeeb3af73a5da18bfc55a273
+| Author: Danaturg22 <danat@danastab.localdomain>
+| Date:   Thu Jan 8 22:13:02 2026 +0200
+| 
+|     add .gitignore
+| 
+|  .gitignore | 5 +++++
+|  1 file changed, 5 insertions(+)
+| 
+* commit be102181ce6734401715962703c472f351d8c632
+| Author: Danaturg22 <danat@danastab.localdomain>
+| Date:   Thu Jan 8 22:07:07 2026 +0200
+| 
+|     -
+| 
+|  TaskManager.cpp | 1 -
+|  1 file changed, 1 deletion(-)
+| 
+* commit e229d6b597421efdf1d6a8da4a6941ec604be466
+| Author: Danaturg22 <danat@danastab.localdomain>
+| Date:   Thu Jan 8 22:04:36 2026 +0200
+| 
+|     typo
+| 
+|  SortedList.h | 448 ++++++++++++++++++++++++++++-----------------------------
+|  1 file changed, 220 insertions(+), 228 deletions(-)
+| 
+* commit 24aacf344b7a4ee8e5957d42785dd3940cdb00d6
+| Author: Danaturg22 <danat@danastab.localdomain>
+| Date:   Thu Jan 8 22:03:35 2026 +0200
+| 
+|     fix the = operator
+| 
+|  SortedList.h    | 482 +++++++++++++++++++++++++++++-------------------------
+|  TaskManager.cpp |   3 +-
+|  2 files changed, 264 insertions(+), 221 deletions(-)
+| 
+* commit 295ebdeb012a23e0640192b5381d35c491067f3b
+| Author: Danaturg22 <danat@danastab.localdomain>
+| Date:   Thu Jan 8 21:41:36 2026 +0200
+| 
+|     add range check to priority
+| 
+|  TaskManager.cpp | 18 ++++++++++++------
+|  1 file changed, 12 insertions(+), 6 deletions(-)
+| 
+* commit 145622b5e4d832f57977a59c3d1bff06d10df9fb
+| Author: Danaturg22 <danat@danastab.localdomain>
+| Date:   Thu Jan 8 21:32:08 2026 +0200
+| 
+|     -
+| 
+|  TaskManager.cpp |  7 +++++--
+|  TaskManager.h   | 12 +++++++-----
+|  2 files changed, 12 insertions(+), 7 deletions(-)
+| 
+* commit 7c33466273b6c95c9fb83865aac4a060ddd043bc
+| Author: Danaturg22 <danat@danastab.localdomain>
+| Date:   Thu Jan 8 21:21:19 2026 +0200
+| 
+|     -
+| 
+|  SortedList.h    | 4 ++--
+|  TaskManager.cpp | 8 ++++----
+|  2 files changed, 6 insertions(+), 6 deletions(-)
+| 
+* commit eea1c2117fc801f4d72eb500221928b3d2182011
+| Author: Danaturg22 <danat@danastab.localdomain>
+| Date:   Thu Jan 8 21:04:24 2026 +0200
+| 
+|     -
+| 
+|  SortedList.h    | 4 ++--
+|  TaskManager.cpp | 6 +++---
+|  2 files changed, 5 insertions(+), 5 deletions(-)
+| 
 * commit 05a3970d40b31c7e2774ae36e6c590626ee80372
 | Author: Danaturg22 <danat@danastab.localdomain>
 | Date:   Thu Jan 8 20:51:31 2026 +0200
