@@ -67,7 +67,8 @@ void TaskManager::bumpPriorityByType(TaskType type, int priority) {
 
             if (task.getType() == type) {
                 int newPriority = task.getPriority() + priority;
-                if (newPriority > 100) { //checks if newPriority is in allowed range
+                if (newPriority > 100) {
+                    //checks if newPriority is in allowed range
                     newPriority = 100;
                 }
                 task.setPriority(newPriority);
