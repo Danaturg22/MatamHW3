@@ -13,5 +13,7 @@ add_executable(MatamHW3
     SortedList.h
     Task.cpp
     Task.h
-    TaskManager.h)
+    TaskManager.h
+        TaskManager.cpp
+        TaskManager.cpp)
 

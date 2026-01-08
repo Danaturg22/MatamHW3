@@ -1,6 +1,13 @@
 
 #include "Task.h"
 
+void Task::setPriority(int newPriority) {
+    if (newPriority < 0 ||newPriority > 100) {
+        throw std::invalid_argument("Priority must be non-negative");
+    }
+    m_priority = newPriority;
+}
+
 // Constructor
 Task::Task(int priority, TaskType type, const string &desc)
     : m_description(desc), m_priority(priority), m_type(type)

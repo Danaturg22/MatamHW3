@@ -24,11 +24,13 @@ public:
      *
      * Note - you may add =default if needed.
      */
-    TaskManager() = default;
-
+~TaskManager();
+ TaskManager(): numberOfEmployees(0) {
+ }
     /**
      * @brief Deleted copy constructor to prevent copying of TaskManager objects.
      */
+ //ask Dana is she did this
     TaskManager(const TaskManager& other) = delete;
 
     /**

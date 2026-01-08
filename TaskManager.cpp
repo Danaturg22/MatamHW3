@@ -6,6 +6,75 @@
 #include "TaskManager.h"
 #include "SortedList.h"
 
+TaskManager::~TaskManager() {
+for(int i = 0; i< numberOfEmployees; ++i) {
+    delete &employees[i].getTasks();
+    }
+}
+
+
+
+
+void TaskManager::assignTask(const string& personName, const Task& task) {
+    for(int i = 0; i < numberOfEmployees; ++i) {
+        //check if the person is inside the TaskManger's list of employees
+        if ( employees[i].getName() == personName) {
+            employees[i].assignTask(task);
+            return;
+
+        }
+    }
+//if the person is not in the list of employees, check if the list of employees is full
+//if not then add the personName to the array
+ if (numberOfEmployees < MAX_PERSONS) {
+     //create a tasks sortedlist for the new employee who was just added to the TaskManger
+     SortedList<Task>* tasks = new SortedList<Task>;
+
+     employees[numberOfEmployees] = Person(personName);
+     employees[numberOfEmployees].setTasks(*tasks);
+     employees[numberOfEmployees].assignTask(task);
+    // number of employees is at full
+} else {
+    throw std::runtime_error("TaskManager is full");
+}
+}
+void TaskManager::completeTask(const string& personName) {
+    for(int i = 0; i < numberOfEmployees; ++i) {
+        //check if the person is inside the TaskManger's list of employees
+        if ( employees[i].getName() == personName) {
+//find the task that is highest property of the person
+//the complete task function will complete Task
+            employees[i].completeTask();
+        }
+    }
+
+}
+
+void TaskManager::bumpPriorityByType(TaskType type, int priority) {
+    if (priority < 0) return;
+
+    for (int i = 0; i < numberOfEmployees; ++i) {
+        const SortedList<Task>& oldTasks = employees[i].getTasks();
+
+        SortedList<Task>* newTasks = new SortedList<Task>;
+
+        for (auto it = oldTasks.begin(); it != oldTasks.end(); ++it) {
+            Task t = *it;
+
+            if (t.getType() == type) {
+                t.setPriority(t.getPriority() + priority);
+            }
+
+            newTasks->insert(t);
+        }
+    delete &oldTasks;
+        employees[i].setTasks(*newTasks);
+
+    }
+}
+
+
+
 //printAllEmployees runs the employees array, according to the employees amount
 //and prints every person using the '<<' operator
 void TaskManager::printAllEmployees() const {
@@ -22,11 +91,11 @@ void TaskManager::printAllTasks() const {
     for (int i = 0; i < numberOfEmployees; i++) {
         //list of all the tasks of an employee
         const SortedList<Task>& employeeTasks = employees[i].getTasks();
-        for (auto iterator = employeeTasks.begin(); iterator != employeeTasks.end(); iterator++) {
+        for (auto iterator = employeeTasks.begin(); iterator != employeeTasks.end(); ++iterator) {
             allTasks.insert(*iterator); //insert every task to the allTasks list
         }
     }
-    for (auto iterator = allTasks.begin(); iterator != allTasks.end(); iterator++) {
+    for (auto iterator = allTasks.begin(); iterator != allTasks.end(); ++iterator) {
         std::cout << (*iterator) << std::endl;
     }
 }

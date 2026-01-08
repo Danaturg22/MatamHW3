@@ -42,6 +42,17 @@ private:
     TaskType m_type;
 
 public:
+ /**
+     * @brief Adds delta to the task's priority.
+     *
+     * @param delta Amount to add (must be non-negative).
+     * @return void
+     *
+     * @error If delta is negative, throws std::invalid_argument.
+     */
+
+ void setPriority(int newPriority);
+
     /**
      * @brief Constructor to create a Task object.
      *
