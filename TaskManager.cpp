@@ -53,21 +53,27 @@ void TaskManager::completeTask(const string& personName) {
 }
 
 void TaskManager::bumpPriorityByType(TaskType type, int priority) {
-    if (priority < 0) return;
+    if (priority < 0) {
+        return;
+    }
 
     for (int i = 0; i < numberOfEmployees; ++i) {
         const SortedList<Task>& oldTasks = employees[i].getTasks();
 
         SortedList<Task> newTasks;
 
-        for (auto it = oldTasks.begin(); it != oldTasks.end(); ++it) {
-            Task t = *it;
+        for (auto iterator = oldTasks.begin(); iterator != oldTasks.end(); ++iterator) {
+            Task task = *iterator;
 
-            if (t.getType() == type) {
-                t.setPriority(t.getPriority() + priority);
+            if (task.getType() == type) {
+                int newPriority = task.getPriority() + priority;
+                if (newPriority > 100) { //checks if newPriority is in allowed range
+                    newPriority = 100;
+                }
+                task.setPriority(newPriority);
             }
 
-            newTasks.insert(t);
+            newTasks.insert(task);
         }
         //delete &oldTasks;
         employees[i].setTasks(newTasks);
