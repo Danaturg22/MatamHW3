@@ -28,35 +28,33 @@ namespace mtm {
         //constructors and destructor:
         SortedList() : head(nullptr), size(0) {
         } // - creates an empty list.
-        SortedList(const SortedList& original) : head(nullptr), size(original.size) {
+        SortedList(const SortedList& original) : head(nullptr), size(0) {
             //copy constractor of Node
-            Node* current = original.head;
-            while (current != nullptr) {
-                insert(current->value);
-                current = current->next;
+            for (SortedList<T>::ConstIterator iterator = original.begin();
+                 iterator != original.end(); ++iterator) {
+                this->insert(*iterator);
+                 }
             }
-        }
 
         SortedList& operator=(const SortedList& original) {
             //- assignment operator
-            if (this != &original) {
-                Node* current = head;
-                while (current != nullptr) {
-                    Node* temporary = current;
-                    current = current->next;
-                    delete temporary;
-                }
-                head = nullptr;
-                size = 0;
-                current = original.head;
-                while (current != nullptr) {
-                    insert(current->value);
-                    current = current->next;
-                }
+            if (this == &original) {
+                return *this;
             }
-
+            while (head) {
+                Node* temp = head;
+                head = head->next;
+                delete temp;
+            }
+            size = 0;
+            head = nullptr; //clean the first list before copying the second
+            for (SortedList<T>::ConstIterator iterator = original.begin();
+                 iterator != original.end(); ++iterator) {
+                this->insert(*iterator);
+                 }
             return *this;
         }
+
 
         SortedList& insert(T element) {
             Node* newNode = new Node(element);
@@ -117,7 +115,7 @@ namespace mtm {
             }
             Node* pointer = head; //pointer to run the list
             while (pointer->next != nullptr && (pointer->next->value > element
-                        || element > pointer->next->value)) {
+                || element > pointer->next->value)) {
                 pointer = pointer->next;
             }
             if (pointer->next != nullptr) {
@@ -134,10 +132,13 @@ namespace mtm {
             if (!(iterator != end())) {
                 return *this; //nothing to remove
             }
-            return remove(*iterator); //return the remove function with the element of the iterator
+            return remove(*iterator);
+            //return the remove function with the element of the iterator
         }
 
-        template <typename Predicate>
+        template
+        <
+            typename Predicate>
         SortedList filter(Predicate predicate) const {
             SortedList filteredList;
             for (auto iterator = begin(); iterator != end(); ++iterator) {
@@ -149,7 +150,9 @@ namespace mtm {
             return filteredList;
         }
 
-        template <typename Operation>
+        template
+        <
+            typename Operation>
         SortedList apply(Operation operation) const {
             SortedList appliedList;
             for (auto iterator = begin(); iterator != end(); ++iterator) {
