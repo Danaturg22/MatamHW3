@@ -15,7 +15,7 @@ private:
     static const int MAX_PERSONS = 10;
     Person employees[MAX_PERSONS]; //array of all employees
     int numberOfEmployees; //counts how many employees
-    int taskIdCounter;
+    int taskIdCounter; //counter to the id of the tasks
     // Note - Additional private fields and methods can be added if needed.
 
 public:

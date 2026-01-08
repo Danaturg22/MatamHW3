@@ -71,10 +71,15 @@ void TaskManager::bumpPriorityByType(TaskType type, int priority) {
                     //checks if newPriority is in allowed range
                     newPriority = 100;
                 }
-                task.setPriority(newPriority);
+                Task updatedTask(newPriority, task.getType(), task.getDeacription());
+                //new task with updated priority
+                updatedTask.setId(task.getId()); //same id
+                newTasks.insert(updatedTask);
             }
 
-            newTasks.insert(task);
+            else {
+                newTasks.insert(task);
+            }
         }
         //delete &oldTasks;
         employees[i].setTasks(newTasks);
