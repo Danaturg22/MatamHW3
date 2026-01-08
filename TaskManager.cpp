@@ -7,47 +7,46 @@
 #include "SortedList.h"
 
 TaskManager::~TaskManager() {
-for(int i = 0; i< numberOfEmployees; ++i) {
-    delete &employees[i].getTasks();
-    }
+    //  for (int i = 0; i < numberOfEmployees; ++i) {
+    //      delete &employees[i].getTasks();
+    //  }
 }
-
-
 
 
 void TaskManager::assignTask(const string& personName, const Task& task) {
-    for(int i = 0; i < numberOfEmployees; ++i) {
+    for (int i = 0; i < numberOfEmployees; ++i) {
         //check if the person is inside the TaskManger's list of employees
-        if ( employees[i].getName() == personName) {
+        if (employees[i].getName() == personName) {
             employees[i].assignTask(task);
             return;
-
         }
     }
-//if the person is not in the list of employees, check if the list of employees is full
-//if not then add the personName to the array
- if (numberOfEmployees < MAX_PERSONS) {
-     //create a tasks sortedlist for the new employee who was just added to the TaskManger
-     SortedList<Task>* tasks = new SortedList<Task>;
+    //if the person is not in the list of employees, check if the list of employees is full
+    //if not then add the personName to the array
+    if (numberOfEmployees < MAX_PERSONS) {
+        //create a tasks sortedlist for the new employee who was just added to the TaskManger
+        SortedList<Task>* tasks = new SortedList<Task>;
 
-     employees[numberOfEmployees] = Person(personName);
-     employees[numberOfEmployees].setTasks(*tasks);
-     employees[numberOfEmployees].assignTask(task);
-    // number of employees is at full
-} else {
-    throw std::runtime_error("TaskManager is full");
+        employees[numberOfEmployees] = Person(personName);
+        employees[numberOfEmployees].setTasks(*tasks);
+        employees[numberOfEmployees].assignTask(task);
+        numberOfEmployees++;
+        // number of employees is at full
+    }
+    else {
+        throw std::runtime_error("TaskManager is full");
+    }
 }
-}
+
 void TaskManager::completeTask(const string& personName) {
-    for(int i = 0; i < numberOfEmployees; ++i) {
+    for (int i = 0; i < numberOfEmployees; ++i) {
         //check if the person is inside the TaskManger's list of employees
-        if ( employees[i].getName() == personName) {
-//find the task that is highest property of the person
-//the complete task function will complete Task
+        if (employees[i].getName() == personName) {
+            //find the task that is highest property of the person
+            //the complete task function will complete Task
             employees[i].completeTask();
         }
     }
-
 }
 
 void TaskManager::bumpPriorityByType(TaskType type, int priority) {
@@ -67,12 +66,10 @@ void TaskManager::bumpPriorityByType(TaskType type, int priority) {
 
             newTasks->insert(t);
         }
-    delete &oldTasks;
+        //delete &oldTasks;
         employees[i].setTasks(*newTasks);
-
     }
 }
-
 
 
 //printAllEmployees runs the employees array, according to the employees amount

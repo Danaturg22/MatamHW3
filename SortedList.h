@@ -57,14 +57,16 @@ namespace mtm {
         }
 
         SortedList& insert(T element) {
-            Node* newNode = new Node(element); //creates a new node for the element and next will be null[tr
+            Node* newNode = new Node(element);
+            //creates a new node for the element and next will be null[tr
             if (head == nullptr) {
                 //if this list is empty,
                 head = newNode; // update head
                 ++(this->size);
                 return *this;
                 //or if element should go before the head node's value
-            } else if(element > head->value) {
+            }
+            else if (element > head->value) {
                 newNode->next = head; //new node points to the head
                 head = newNode; // update head
                 ++(this->size);
@@ -80,7 +82,6 @@ namespace mtm {
             size++;
             return *this;
         }
-
 
 
         int length() const {
@@ -126,21 +127,44 @@ namespace mtm {
             return *this;
         }
 
+        template <typename Predicate>
+        SortedList filter(Predicate predicate) const {
+            SortedList filteredList;
+            for (auto iterator = begin(); iterator != end(); ++iterator) {
+                if (predicate(*iterator)) {
+                    //check the predicate
+                    filteredList.insert(*iterator); //add the filtered elements to filteredList
+                }
+            }
+            return filteredList;
+        }
+
+        template<typename Operation>
+        SortedList apply(Operation operation) const {
+            SortedList appliedList;
+            for (auto iterator = begin(); iterator != end(); ++iterator) {
+                appliedList.insert(operation(*iterator));
+                //add the operation result to appliedList
+            }
+            return appliedList;
+        }
+
+
         //these methods have sortedList as the invoking object and simply use
         //the ConstTtertor's construtor to return an Iterator to the begning of the linked list/SprtedList
         //and to the end of the sortedList
         //the begining of the sorted list is reprensted by the first node in the list
         //the end method is instructed to return a pointer to one after the last elemnt inside the sprtedlist which
         // is not a node in the list it is a pointer called nullptr
-// these methods call the constructor defined inside of the private part Iterator class
-//which is alright because SortLIst is a friend to the Iterator class
-        ConstIterator begin() const { return ConstIterator(head); }
-        ConstIterator end() const { return ConstIterator(nullptr); }
+        // these methods call the constructor defined inside of the private part Iterator class
+        //which is alright because SortLIst is a friend to the Iterator class
+        ConstIterator begin() const {
+            return ConstIterator(head);
+        }
 
-
-
-
-
+        ConstIterator end() const {
+            return ConstIterator(nullptr);
+        }
 
 
         /* functions:
@@ -151,6 +175,7 @@ namespace mtm {
         * 12. apply - returns a new list with elements that were modified by an operation
         */
     };
+
     // The definition of a ConstIterator for a SortedList
     //a ConstIterator is an object with one field and that field contains the node inside
     // the LinkedList that the iterator 'points' too
@@ -179,7 +204,6 @@ namespace mtm {
          */
 
 
-
         //this line of code allows me to use the NickName Node instead of the full
         // precise name of the Node variable (which is a subclass of the SortedList class)
         using Node = typename SortedList<T>::Node;
@@ -190,12 +214,11 @@ namespace mtm {
         // NOT EVERY Node* is a valid Iterator
 
 
-        explicit ConstIterator(const Node* node) : current(node) {}
-        friend class SortedList<T>;  //allows begin and end to call teh constructor
+        explicit ConstIterator(const Node* node) : current(node) {
+        }
+
+        friend class SortedList<T>; //allows begin and end to call teh constructor
     public:
-
-
-
         //copy constructor is public cuz users want to be able to copy iterators
 
         ConstIterator(const ConstIterator&) = default;
@@ -211,40 +234,41 @@ namespace mtm {
         //and will return a reference to a pointer to the next node
         //inside the linked list.
         ConstIterator& operator++() {
-
             //if the iterator is currently pointing to the last node inside the linked list
             //then there isn't a 'next node' so we will throw an error
-            if(current == nullptr) {
+            if (current == nullptr) {
                 throw std::out_of_range("Iterator out of range");
             }
-            current = current ->next;
+            current = current->next;
             return *this; //will return a reference to an iterator after it was updated
             //
         }
+
         //other and this point to the same place in memory meaning that they are the
         //same pointer then the function will return false and other it will return true
         bool operator!=(const ConstIterator& other) const {
             //this is a comparision between two pointers which is defined
-            if(current == other.current) {
+            if (current == other.current) {
                 return false;
             }
             return true;
         }
+
         //this opertar will return the value that the iterator is pointing at. meaning it will derefrnce
         //the value of the iterator, not allowing us to change the value of the iterator only to read  that value.
-        const T& operator*() const{
+        const T& operator*() const {
             //if the current iterator is pointing to the element after the last element of the list then current is null
             //and the current Node is not defined
-            if(current == nullptr) {
+            if (current == nullptr) {
                 throw std::out_of_range("Iterator out of range");
             }
-            return current->value; //dereferencing the iterator to the current node which has an element
+            return current->value;
+            //dereferencing the iterator to the current node which has an element
             //of type typename
-
         }
-
     };
 }
+
 /**
          *
          * the class should support the following public interface:
