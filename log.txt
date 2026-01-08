@@ -1,0 +1,370 @@
+* commit 05a3970d40b31c7e2774ae36e6c590626ee80372
+| Author: Danaturg22 <danat@danastab.localdomain>
+| Date:   Thu Jan 8 20:51:31 2026 +0200
+| 
+|     -
+| 
+|  SortedList.h | 53 ++++++++++++++++++++++++++++-------------------------
+|  1 file changed, 28 insertions(+), 25 deletions(-)
+| 
+* commit a618092ab594110dedfa71fe4078a4665b3c4973
+| Author: Danaturg22 <danat@danastab.localdomain>
+| Date:   Thu Jan 8 20:28:12 2026 +0200
+| 
+|     -
+| 
+|  SortedList.h | 5 +++--
+|  1 file changed, 3 insertions(+), 2 deletions(-)
+| 
+* commit 741bdaeee978107e75b69d5463215b2c197ee75d
+| Author: Danaturg22 <danat@danastab.localdomain>
+| Date:   Thu Jan 8 20:23:29 2026 +0200
+| 
+|     -
+| 
+|  SortedList.h | 4 ++--
+|  1 file changed, 2 insertions(+), 2 deletions(-)
+| 
+* commit 639cba2440d7ae377f62a99cb0fe6c94b9d7b4f5
+| Author: Danaturg22 <danat@danastab.localdomain>
+| Date:   Thu Jan 8 20:21:07 2026 +0200
+| 
+|     -
+| 
+|  SortedList.h | 11 ++++++++++-
+|  1 file changed, 10 insertions(+), 1 deletion(-)
+| 
+* commit 11ec450a6d61b79207bc47d9ef627dd7960f9ffe
+| Author: Danaturg22 <danat@danastab.localdomain>
+| Date:   Thu Jan 8 20:09:38 2026 +0200
+| 
+|     updated version
+| 
+|  SortedList.h | 2 +-
+|  1 file changed, 1 insertion(+), 1 deletion(-)
+| 
+* commit ff91303ab7ac28916883c34f4edc2e674d283dc5
+| Author: Danaturg22 <danat@danastab.localdomain>
+| Date:   Thu Jan 8 20:08:51 2026 +0200
+| 
+|     Remove garbege add gitignore
+| 
+|  SortedList.h                                      |   76 +-
+|  TaskManager.cpp                                   |   55 +-
+|  cmake-build-debug/.cmake/api/v1/query/cache-v2    |    0
+|  .../.cmake/api/v1/query/cmakeFiles-v1             |    0
+|  .../.cmake/api/v1/query/codemodel-v2              |    0
+|  .../.cmake/api/v1/query/toolchains-v1             |    0
+|  .../v1/reply/cache-v2-8d6582c3f090d4c80de9.json   | 1327 -------------------
+|  .../reply/cmakeFiles-v1-3691e9e18c931f1034ab.json |  165 ---
+|  .../reply/codemodel-v2-52e25709b3201787b3a3.json  |   60 -
+|  .../directory-.-Debug-d0094a50bb2071803777.json   |   14 -
+|  .../v1/reply/index-2026-01-07T12-58-20-0067.json  |  108 --
+|  ...arget-MatamHW3-Debug-cf86b985e1344b1b952b.json |  174 ---
+|  .../reply/toolchains-v1-e35c2bdc62c44a5e761f.json |   93 --
+|  cmake-build-debug/CMakeCache.txt                  |  415 ------
+|  .../CMakeFiles/3.29.6/CMakeCCompiler.cmake        |   80 --
+|  .../CMakeFiles/3.29.6/CMakeCXXCompiler.cmake      |   92 --
+|  .../3.29.6/CMakeDetermineCompilerABI_C.bin        |  Bin 43069 -> 0 bytes
+|  .../3.29.6/CMakeDetermineCompilerABI_CXX.bin      |  Bin 43088 -> 0 bytes
+|  .../CMakeFiles/3.29.6/CMakeRCCompiler.cmake       |    6 -
+|  .../CMakeFiles/3.29.6/CMakeSystem.cmake           |   15 -
+|  .../3.29.6/CompilerIdC/CMakeCCompilerId.c         |  895 -------------
+|  .../CMakeFiles/3.29.6/CompilerIdC/a.exe           |  Bin 43144 -> 0 bytes
+|  .../3.29.6/CompilerIdCXX/CMakeCXXCompilerId.cpp   |  878 ------------
+|  .../CMakeFiles/3.29.6/CompilerIdCXX/a.exe         |  Bin 43172 -> 0 bytes
+|  .../CMakeFiles/CMakeConfigureLog.yaml             |  454 -------
+|  .../CMakeFiles/TargetDirectories.txt              |    3 -
+|  cmake-build-debug/CMakeFiles/clion-Debug-log.txt  |    4 -
+|  .../CMakeFiles/clion-environment.txt              |    5 -
+|  cmake-build-debug/CMakeFiles/cmake.check_cache    |    1 -
+|  cmake-build-debug/CMakeFiles/rules.ninja          |   64 -
+|  cmake-build-debug/Testing/Temporary/LastTest.log  |    3 -
+|  cmake-build-debug/build.ninja                     |  168 ---
+|  cmake-build-debug/cmake_install.cmake             |   49 -
+|  33 files changed, 76 insertions(+), 5128 deletions(-)
+| 
+* commit 4c7548864680d65384c9308e410ffa5ec656e12e
+| Author: Danaturg22 <danat@danastab.localdomain>
+| Date:   Thu Jan 8 19:40:42 2026 +0200
+| 
+|     last function
+| 
+|  TaskManager.cpp | 20 ++++++++++++++++++--
+|  1 file changed, 18 insertions(+), 2 deletions(-)
+| 
+* commit 41cc335b49f4adb10f059dcf3ecedaa28e29f8e4
+| Author: Shira Perez <shira.perez@campus.technion.ac.il>
+| Date:   Thu Jan 8 19:13:19 2026 +0200
+| 
+|     finish working on the TaskManger.cpp
+| 
+|  CMakeLists.txt                                    |    4 +-
+|  SortedList.h                                      |  119 +-
+|  Task.cpp                                          |    7 +
+|  Task.h                                            |   11 +
+|  TaskManager.cpp                                   |   73 +-
+|  TaskManager.h                                     |    6 +-
+|  cmake-build-debug/.cmake/api/v1/query/cache-v2    |    0
+|  .../.cmake/api/v1/query/cmakeFiles-v1             |    0
+|  .../.cmake/api/v1/query/codemodel-v2              |    0
+|  .../.cmake/api/v1/query/toolchains-v1             |    0
+|  .../v1/reply/cache-v2-8d6582c3f090d4c80de9.json   | 1327 +++++++++++++++++++
+|  .../reply/cmakeFiles-v1-3691e9e18c931f1034ab.json |  165 +++
+|  .../reply/codemodel-v2-52e25709b3201787b3a3.json  |   60 +
+|  .../directory-.-Debug-d0094a50bb2071803777.json   |   14 +
+|  .../v1/reply/index-2026-01-07T12-58-20-0067.json  |  108 ++
+|  ...arget-MatamHW3-Debug-cf86b985e1344b1b952b.json |  174 +++
+|  .../reply/toolchains-v1-e35c2bdc62c44a5e761f.json |   93 ++
+|  cmake-build-debug/CMakeCache.txt                  |  415 ++++++
+|  .../CMakeFiles/3.29.6/CMakeCCompiler.cmake        |   80 ++
+|  .../CMakeFiles/3.29.6/CMakeCXXCompiler.cmake      |   92 ++
+|  .../3.29.6/CMakeDetermineCompilerABI_C.bin        |  Bin 0 -> 43069 bytes
+|  .../3.29.6/CMakeDetermineCompilerABI_CXX.bin      |  Bin 0 -> 43088 bytes
+|  .../CMakeFiles/3.29.6/CMakeRCCompiler.cmake       |    6 +
+|  .../CMakeFiles/3.29.6/CMakeSystem.cmake           |   15 +
+|  .../3.29.6/CompilerIdC/CMakeCCompilerId.c         |  895 +++++++++++++
+|  .../CMakeFiles/3.29.6/CompilerIdC/a.exe           |  Bin 0 -> 43144 bytes
+|  .../3.29.6/CompilerIdCXX/CMakeCXXCompilerId.cpp   |  878 ++++++++++++
+|  .../CMakeFiles/3.29.6/CompilerIdCXX/a.exe         |  Bin 0 -> 43172 bytes
+|  .../CMakeFiles/CMakeConfigureLog.yaml             |  454 +++++++
+|  .../CMakeFiles/TargetDirectories.txt              |    3 +
+|  cmake-build-debug/CMakeFiles/clion-Debug-log.txt  |    4 +
+|  .../CMakeFiles/clion-environment.txt              |    5 +
+|  cmake-build-debug/CMakeFiles/cmake.check_cache    |    1 +
+|  cmake-build-debug/CMakeFiles/rules.ninja          |   64 +
+|  cmake-build-debug/Testing/Temporary/LastTest.log  |    3 +
+|  cmake-build-debug/build.ninja                     |  168 +++
+|  cmake-build-debug/cmake_install.cmake             |   49 +
+|  37 files changed, 5263 insertions(+), 30 deletions(-)
+| 
+* commit 56ba13998ded56c7081d3ad01f1c365a05775c7c
+| Author: Danaturg22 <danat@danastab.localdomain>
+| Date:   Tue Jan 6 21:08:29 2026 +0200
+| 
+|     Cleanup: remove IDE files and add gitignore
+| 
+|  .idea/.gitignore                                  |    8 -
+|  .idea/MatamHW3.iml                                |    2 -
+|  .idea/editor.xml                                  |  580 --------
+|  .idea/misc.xml                                    |    7 -
+|  .idea/modules.xml                                 |    8 -
+|  .idea/vcs.xml                                     |    6 -
+|  cmake-build-debug/.cmake/api/v1/query/cache-v2    |    0
+|  .../.cmake/api/v1/query/cmakeFiles-v1             |    0
+|  .../.cmake/api/v1/query/codemodel-v2              |    0
+|  .../.cmake/api/v1/query/toolchains-v1             |    0
+|  .../v1/reply/cache-v2-8d6582c3f090d4c80de9.json   | 1327 -------------------
+|  .../reply/cmakeFiles-v1-3691e9e18c931f1034ab.json |  165 ---
+|  .../reply/codemodel-v2-ad17d940ac78dd93ac3f.json  |   60 -
+|  .../directory-.-Debug-d0094a50bb2071803777.json   |   14 -
+|  .../v1/reply/index-2026-01-06T17-13-54-0546.json  |  108 --
+|  ...arget-MatamHW3-Debug-d78cefe6b37848634271.json |  166 ---
+|  .../reply/toolchains-v1-e35c2bdc62c44a5e761f.json |   93 --
+|  cmake-build-debug/CMakeCache.txt                  |  415 ------
+|  .../CMakeFiles/3.29.6/CMakeCCompiler.cmake        |   80 --
+|  .../CMakeFiles/3.29.6/CMakeCXXCompiler.cmake      |   92 --
+|  .../3.29.6/CMakeDetermineCompilerABI_C.bin        |  Bin 43069 -> 0 bytes
+|  .../3.29.6/CMakeDetermineCompilerABI_CXX.bin      |  Bin 43088 -> 0 bytes
+|  .../CMakeFiles/3.29.6/CMakeRCCompiler.cmake       |    6 -
+|  .../CMakeFiles/3.29.6/CMakeSystem.cmake           |   15 -
+|  .../3.29.6/CompilerIdC/CMakeCCompilerId.c         |  895 -------------
+|  .../CMakeFiles/3.29.6/CompilerIdC/a.exe           |  Bin 43144 -> 0 bytes
+|  .../3.29.6/CompilerIdCXX/CMakeCXXCompilerId.cpp   |  878 ------------
+|  .../CMakeFiles/3.29.6/CompilerIdCXX/a.exe         |  Bin 43172 -> 0 bytes
+|  .../CMakeFiles/CMakeConfigureLog.yaml             |  454 -------
+|  .../CMakeFiles/TargetDirectories.txt              |    3 -
+|  cmake-build-debug/CMakeFiles/clion-Debug-log.txt  |    4 -
+|  .../CMakeFiles/clion-environment.txt              |    5 -
+|  cmake-build-debug/CMakeFiles/cmake.check_cache    |    1 -
+|  cmake-build-debug/CMakeFiles/rules.ninja          |   64 -
+|  cmake-build-debug/Testing/Temporary/LastTest.log  |    3 -
+|  cmake-build-debug/build.ninja                     |  161 ---
+|  cmake-build-debug/cmake_install.cmake             |   49 -
+|  37 files changed, 5669 deletions(-)
+|   
+*   commit 7cb50f618a0b920b817919c931ff2adbabb34fcc
+|\  Merge: cba2f1c df5599f
+| | Author: Danaturg22 <danat@danastab.localdomain>
+| | Date:   Tue Jan 6 21:05:15 2026 +0200
+| | 
+| |     Merge branch 'master' of https://github.com/Danaturg22/MatamHW3
+| | 
+| * commit df5599f0206421ce1d3d8a7d40e45b6ee78071ea
+| | Author: Shira Perez <shira.perez@campus.technion.ac.il>
+| | Date:   Tue Jan 6 18:13:02 2026 +0200
+| | 
+| |     commit chnages before working on part 4.2.2
+| | 
+| |  .idea/.gitignore                                 |    8 +
+| |  .idea/MatamHW3.iml                               |    2 +
+| |  .idea/editor.xml                                 |  580 ++++++++
+| |  .idea/misc.xml                                   |    7 +
+| |  .idea/modules.xml                                |    8 +
+| |  .idea/vcs.xml                                    |    6 +
+| |  CMakeLists.txt                                   |   30 +-
+| |  SortedList.h                                     |   24 +-
+| |  cmake-build-debug/.cmake/api/v1/query/cache-v2   |    0
+| |  .../.cmake/api/v1/query/cmakeFiles-v1            |    0
+| |  .../.cmake/api/v1/query/codemodel-v2             |    0
+| |  .../.cmake/api/v1/query/toolchains-v1            |    0
+| |  .../v1/reply/cache-v2-8d6582c3f090d4c80de9.json  | 1327 ++++++++++++++++++
+| |  .../cmakeFiles-v1-3691e9e18c931f1034ab.json      |  165 +++
+| |  .../reply/codemodel-v2-ad17d940ac78dd93ac3f.json |   60 +
+| |  .../directory-.-Debug-d0094a50bb2071803777.json  |   14 +
+| |  .../v1/reply/index-2026-01-06T17-13-54-0546.json |  108 ++
+| |  ...rget-MatamHW3-Debug-d78cefe6b37848634271.json |  166 +++
+| |  .../toolchains-v1-e35c2bdc62c44a5e761f.json      |   93 ++
+| |  cmake-build-debug/CMakeCache.txt                 |  415 ++++++
+| |  .../CMakeFiles/3.29.6/CMakeCCompiler.cmake       |   80 ++
+| |  .../CMakeFiles/3.29.6/CMakeCXXCompiler.cmake     |   92 ++
+| |  .../3.29.6/CMakeDetermineCompilerABI_C.bin       |  Bin 0 -> 43069 bytes
+| |  .../3.29.6/CMakeDetermineCompilerABI_CXX.bin     |  Bin 0 -> 43088 bytes
+| |  .../CMakeFiles/3.29.6/CMakeRCCompiler.cmake      |    6 +
+| |  .../CMakeFiles/3.29.6/CMakeSystem.cmake          |   15 +
+| |  .../3.29.6/CompilerIdC/CMakeCCompilerId.c        |  895 ++++++++++++
+| |  .../CMakeFiles/3.29.6/CompilerIdC/a.exe          |  Bin 0 -> 43144 bytes
+| |  .../3.29.6/CompilerIdCXX/CMakeCXXCompilerId.cpp  |  878 ++++++++++++
+| |  .../CMakeFiles/3.29.6/CompilerIdCXX/a.exe        |  Bin 0 -> 43172 bytes
+| |  .../CMakeFiles/CMakeConfigureLog.yaml            |  454 ++++++
+| |  .../CMakeFiles/TargetDirectories.txt             |    3 +
+| |  cmake-build-debug/CMakeFiles/clion-Debug-log.txt |    4 +
+| |  .../CMakeFiles/clion-environment.txt             |    5 +
+| |  cmake-build-debug/CMakeFiles/cmake.check_cache   |    1 +
+| |  cmake-build-debug/CMakeFiles/rules.ninja         |   64 +
+| |  cmake-build-debug/Testing/Temporary/LastTest.log |    3 +
+| |  cmake-build-debug/build.ninja                    |  161 +++
+| |  cmake-build-debug/cmake_install.cmake            |   49 +
+| |  39 files changed, 5707 insertions(+), 16 deletions(-)
+| | 
+* | commit cba2f1cb6ef3a376083ba3ae92a14d486871d3e9
+|/  Author: Danaturg22 <danat@danastab.localdomain>
+|   Date:   Tue Jan 6 21:02:31 2026 +0200
+|   
+|       tasksManager printing functions - to be continued
+|   
+|    TaskManager.cpp | 37 +++++++++++++++++++++++++++++++++++++
+|    TaskManager.h   | 13 ++++++++-----
+|    2 files changed, 45 insertions(+), 5 deletions(-)
+| 
+* commit b30b0dd02ca6377aba363416b669373f7248e373
+| Author: Danaturg22 <danat@danastab.localdomain>
+| Date:   Sun Jan 4 16:41:09 2026 +0200
+| 
+|     add begin and end iterarors
+| 
+|  SortedList.h | 90 ++++++++++++++++++++++++++++------------------------------
+|  1 file changed, 44 insertions(+), 46 deletions(-)
+| 
+* commit 02524d2af8f170c5af53db98d85ba9dd0afeb58f
+| Author: Danaturg22 <danat@danastab.localdomain>
+| Date:   Sun Jan 4 16:33:37 2026 +0200
+| 
+|     remove func
+| 
+|  SortedList.h | 120 +++++++++++++++++++++++++++++++++++++--------------------
+|  1 file changed, 79 insertions(+), 41 deletions(-)
+| 
+* commit 8ee14347ed97f1f19f261c9f4420d5124007be1c
+| Author: Danaturg22 <danat@danastab.localdomain>
+| Date:   Sun Jan 4 16:16:13 2026 +0200
+| 
+|     insert function
+| 
+|  CMakeLists.txt |  13 ++++++
+|  SortedList.h   | 133 +++++++++++++++++++++++++++++++++----------------------
+|  2 files changed, 94 insertions(+), 52 deletions(-)
+| 
+* commit b1036dc9dfdbbaf6d3403056f1c6798bd2b1ca79
+| Author: Danaturg22 <danat@danastab.localdomain>
+| Date:   Sun Jan 4 14:05:27 2026 +0200
+| 
+|     "adding .idea/ to /gitignore"
+| 
+|  .gitignore | 1 +
+|  1 file changed, 1 insertion(+)
+| 
+* commit 9b44a7c68afe28b83b94a603fc7141e84fa85d47
+| Author: Danaturg22 <danat@danastab.localdomain>
+| Date:   Sun Jan 4 14:00:19 2026 +0200
+| 
+|     add gitignore
+| 
+|  .gitignore | 0
+|  1 file changed, 0 insertions(+), 0 deletions(-)
+| 
+* commit ccb0f4e87ed442515b43babf53cbb251b73d5d59
+| Author: Danaturg22 <danat@danastab.localdomain>
+| Date:   Wed Dec 31 17:57:48 2025 +0200
+| 
+|     -
+| 
+|  SortedList.h | 2 +-
+|  1 file changed, 1 insertion(+), 1 deletion(-)
+| 
+* commit 68817c64cf7132d39f3bd712d27e0904b4c34798
+| Author: Danaturg22 <danat@danastab.localdomain>
+| Date:   Wed Dec 31 17:57:35 2025 +0200
+| 
+|     -
+| 
+|  SortedList.h | 29 ++++++++++++++++++++++++++---
+|  1 file changed, 26 insertions(+), 3 deletions(-)
+| 
+* commit 8310e5d58848759e439d4e56306aa08d9c56aad3
+| Author: Danaturg22 <danat@danastab.localdomain>
+| Date:   Wed Dec 31 17:41:22 2025 +0200
+| 
+|     include
+| 
+|  main.cpp | 1 +
+|  1 file changed, 1 insertion(+)
+| 
+* commit 3f4255fdc49ffcd8ab6de50f8a2a7c32872807f1
+| Author: Danaturg22 <danat@danastab.localdomain>
+| Date:   Wed Dec 31 17:34:52 2025 +0200
+| 
+|     privates and constractors
+| 
+|  SortedList.h | 9 +++++++++
+|  1 file changed, 9 insertions(+)
+| 
+* commit 115e8b8676f2d6bc310d80b26ebbd3d6283c2959
+| Author: Danaturg22 <danat@danastab.localdomain>
+| Date:   Wed Dec 31 17:34:31 2025 +0200
+| 
+|     privates
+| 
+|  SortedList.h | 10 ++++++++++
+|  1 file changed, 10 insertions(+)
+| 
+* commit b86ae106712eaaa78cbf0cbd4d404d1a2be716a8
+| Author: Danaturg22 <danat@danastab.localdomain>
+| Date:   Wed Dec 31 17:34:13 2025 +0200
+| 
+|     constractors
+| 
+|  SortedList.h | 36 +++++++++++++++++++-----------------
+|  1 file changed, 19 insertions(+), 17 deletions(-)
+| 
+* commit c5722ab4f16cac40fa756f333918cd651d0b3fa8
+  Author: EgbariaMohammad <agbariya@campus.technion.ac.il>
+  Date:   Fri Dec 26 15:46:17 2025 +0200
+  
+      Add files via upload
+  
+   Person.cpp           |  51 +++++
+   Person.h             |  79 ++++++++
+   README.md            |   6 +
+   SortedList.h         |  57 ++++++
+   Task.cpp             |  86 ++++++++
+   Task.h               | 115 +++++++++++
+   TaskManager.h        |  75 +++++++
+   main.cpp             | 531 +++++++++++++++++++++++++++++++++++++++++++++++++
+   tests/test1.expected |   3 +
+   tests/test2.expected |   3 +
+   tests/test3.expected |  30 +++
+   tests/test4.expected |   3 +
+   tests/test5.expected |   3 +
+   tests/test6.expected |  15 ++
+   14 files changed, 1057 insertions(+)
